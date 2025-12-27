@@ -1,0 +1,72 @@
+/* Chakra UI handles the main layout. These are just helpers for Markdown content. */
+
+.markdown-content {
+  line-height: 1.6;
+  color: #e2e8f0;
+  /* Chakra gray.200 */
+}
+
+.markdown-content h1,
+.markdown-content h2,
+.markdown-content h3 {
+  margin-top: 1.5em;
+  margin-bottom: 0.5em;
+  font-weight: bold;
+}
+
+.markdown-content p {
+  margin-bottom: 1em;
+}
+
+.markdown-content ul,
+.markdown-content ol {
+  padding-left: 1.5em;
+  margin-bottom: 1em;
+}
+
+/* Custom scrollbar to match dark theme */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #171923;
+  /* gray.900 */
+}
+
+::-webkit-scrollbar-thumb {
+  background: #4a5568;
+  /* gray.600 */
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #718096;
+  /* gray.500 */
+}
+
+/* Markdown code blocks */
+code {
+  color: #63b3ed;
+  /* blue.300 */
+  background: #2d3748;
+  /* gray.700 */
+  padding: 2px 4px;
+  border-radius: 4px;
+  font-family: monospace;
+}
+
+pre {
+  background: #1a202c;
+  /* gray.900 */
+  padding: 16px;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin-bottom: 1em;
+}
+
+code {
+  color: #4fc3f7;
+  background: #222;
+  padding: 2px 4px;
+}
